@@ -66,6 +66,7 @@ Currently refactoring the package and docker building, the repos, sanitizing cod
 
 ### 2026
 
+- **2026-06-24** Our own module: **sentinel** — a single-pass PREACCESS bot/abuse scorer for NGINX/Angie. Combines multiple signals (CrowdSec feed, JA4H, header anomalies, honeypot paths, request velocity, per-identity error-rate) into one weighted score, then acts per-route: shadow (log only), challenge, tarpit, throttle (bandwidth-cap), block (403/444), or TTL soft-ban — all configurable per `location`, with a static CIDR allowlist and a structured JSON decision log. No network in the request path, fail-open by design. Ships as `libnginx-mod-http-sentinel` (pulled into `nginx-full` / `angie-full`) on next build — **currently in testing**. [Synopsis](https://deb.myguard.nl/nginx/modules-synopsis/#http-sentinel)
 - **2026-06-22** Our own module: **autocert** — in-server ACME (Let's Encrypt) automatic TLS for NGINX/Angie. Obtains, serves and renews ECDSA certificates from worker 0 with no external client and no cron. Supports HTTP-01, TLS-ALPN-01 and DNS-01 (wildcards), External Account Binding (EAB), a certbot-compatible on-disk store, and multiple CAs per vhost. Ships as `libnginx-mod-http-autocert` (pulled into `nginx-full` / `angie-full`) on next build — **currently in testing**. [Article](https://deb.myguard.nl/2026/06/nginx-autocert-module/) · [GitHub](https://github.com/myguard-labs/nginx-autocert-module)
 - **2026-06-17** Released: NGINX-1.31.2 (mainline)
 - **2026-06-16** Released: ANGIE 1.11.7
