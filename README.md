@@ -65,7 +65,7 @@ Currently refactoring the package and docker building, the repos, sanitizing cod
 > Only manual interventions are logged by default — automatic builds are not.
 
 ### 2026
-
+- **2026-09-16** Updated to NGINX 1.13.6 (mainline).
 - **2026-08-20** Updated to NGINX 1.13.4 (mainline).  Launchpad unreachable so that repo will have to wait.
 - **2026-07-13** Our own module: **http-shield** — a legacy-exploit floor for NGINX/Angie. Blocks ~400 compiled-in signatures across 28 categories (Log4Shell, Shellshock, SQLi, path traversal, Java/PHP RCE chains, cloud-metadata SSRF, webshells, n-day exploit paths) in a single Aho-Corasick pass, ~1 µs per request, near-zero false positives, fails closed. **Not a WAF** — ModSecurity/Coraza + CRS stay the front line; this is the always-on floor for hosters who don't control what their customers install. Will ship as `libnginx-mod-http-shield` — **upcoming, not packaged yet**. [Article](https://deb.myguard.nl/articles/nginx-http-shield-module/) · [GitHub](https://github.com/myguard-labs/nginx-http-shield-module)
 - **2026-07-11** Released:  Angie 1.12.0
