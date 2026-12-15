@@ -65,6 +65,7 @@ Currently refactoring the package and docker building, the repos, sanitizing cod
 > Only manual interventions are logged by default — automatic builds are not.
 
 ### 2026
+- **2026-12-15** Switching from OpenSSL-NGINX to OpenSSL-Myguard. Updating to OpenSSL 4.1.1 and some handpicked patches for PQC/MTC/ML-DSA. Rebuilding Angie/NGINX
 - **2026-12-15** Focussing for now on autocert, to get PCQ/MTC/ML-DSA working when it gets activated in march.
 - **2026-12-9** Updated to NGINX 1.13.11 / Angie 1.12.6.
 - **2026-09-16** Updated to NGINX 1.13.6 (mainline).
