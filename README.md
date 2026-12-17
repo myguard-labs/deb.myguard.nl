@@ -38,13 +38,7 @@ echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/deb.myguard.nl.gpg] https://de
 
 ## Links
 
-- [`myguard.deb`](myguard.deb) — bootstrap package that configures the APT source, GPG key and pinning automatically. Install with `curl -fsSLO https://deb.myguard.nl/myguard.deb && sudo dpkg -i myguard.deb`.
-- Full setup guide & repository layout: [deb.myguard.nl/how-to-use](https://deb.myguard.nl/how-to-use/)
 - Browse all repository trees (full per-distro and per-package): [deb.myguard.nl/apt](https://deb.myguard.nl/apt)
-- Why the repo is laid out this way (the full story): [The New deb.myguard.nl Repository Layout: Per-Package APT Trees Explained](https://deb.myguard.nl/2026/05/deb-myguard-apt-repository-layout-per-package-trees/)
-- [NGINX Modules](https://deb.myguard.nl/nginx-modules/)
-- [Post-Quantum Cryptography with NGINX and Angie — ML-KEM Hybrid TLS and How to Configure It](https://deb.myguard.nl/2026/05/post-quantum-cryptography-with-nginx-and-angie-ml-kem-hybrid-tls-and-how-to-configure-it/)
-- [OpenSSL-NGINX — A Dedicated OpenSSL Build for NGINX and Angie](https://deb.myguard.nl/2026/05/openssl-nginx-a-dedicated-openssl-build-for-nginx-and-angie/)
 - More articles: [deb.myguard.nl/articles/](https://deb.myguard.nl/articles/)
 
 ---
@@ -63,6 +57,8 @@ Currently refactoring the package and docker building, the repos, sanitizing cod
 ## NGINX / Angie Changelog
 
 > Only manual interventions are logged by default — automatic builds are not.
+
+> Launchpad does not work properly, I can't even reach it half of the time. I might drop it altogether if this continues.
 
 ### 2026
 - **2026-12-15** Switching from OpenSSL-NGINX to OpenSSL-Myguard. Updating to OpenSSL 4.1.1 and some handpicked patches for PQC/MTC/ML-DSA. Rebuilding Angie/NGINX
