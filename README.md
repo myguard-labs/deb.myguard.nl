@@ -61,6 +61,7 @@ Currently refactoring the package and docker building, the repos, sanitizing cod
 > Launchpad does not work properly, I can't even reach it half of the time. I might drop it altogether if this continues.
 
 ### 2026
+- **2026-12-17** Porting a lot of patches from OpenResty and FreeNGINX to our NGINX/Angie stack. Also designing a new test framework for our NGINX/ANGIE debian package and fixing bugs/inconsistencies it will find.
 - **2026-12-15** Switching from OpenSSL-NGINX to OpenSSL-Myguard. Updating to OpenSSL 4.1.1 and some handpicked patches for PQC/MTC/ML-DSA. Rebuilding Angie/NGINX
 - **2026-12-15** Focussing for now on autocert, to get PCQ/MTC/ML-DSA working when it gets activated in march.
 - **2026-12-9** Updated to NGINX 1.13.11 / Angie 1.12.6.
