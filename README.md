@@ -36,6 +36,16 @@ echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/deb.myguard.nl.gpg] https://de
   | sudo tee /etc/apt/sources.list.d/deb.myguard.nl-angie.list
 ```
 
+## Snuffleupagus packages
+
+MyGuard's `php*-snuffleupagus` packages were retired on December 19, 2026.
+Use [Ondřej Surý's PHP repository](https://deb.sury.org/) on supported Debian
+releases or his [PHP PPA](https://launchpad.net/~ondrej/+archive/ubuntu/php)
+on supported Ubuntu releases. Check availability for your release and PHP
+version. Bullseye and Forky lack equivalent packages from Ondřej's repository.
+Existing installations should preserve their custom rulebooks and keys when
+migrating. The replacement package ships its own default rules.
+
 ## Links
 
 - Browse all repository trees (full per-distro and per-package): [deb.myguard.nl/apt](https://deb.myguard.nl/apt)
